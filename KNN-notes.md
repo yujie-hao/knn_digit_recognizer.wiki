@@ -1,5 +1,3 @@
-Welcome to the knn_digit_recognizer wiki!
-
 ![training data set 4 examples](https://github.com/yujie-hao/knn_digit_recognizer/blob/master/resource/4%20rows%20training%20data%20set.jpeg)
 
 ![k from 1 to 8 (neighbor number tune), results in different accuracy](https://github.com/yujie-hao/knn_digit_recognizer/blob/master/resource/k%20from%201%20to%208.jpeg)
